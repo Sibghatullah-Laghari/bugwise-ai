@@ -19,7 +19,7 @@ BugWise AI is a rule-based Streamlit application for assessing the quality of so
 - Downloadable Markdown output.
 - Deterministic pytest suite for assessment logic and report generation..
 
-## Project Structure
+## Project Structure:-
 
 ```text
 bugwise-ai/
