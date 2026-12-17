@@ -15,7 +15,7 @@ wheels/
 pip-wheel-metadata/.
 
 # =========================
-# Virtual environments
+# Virtual environments:-
 # =========================
 .venv/
 venv/
