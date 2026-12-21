@@ -1,6 +1,6 @@
 
 # =========================
-# Python:-
+# Python:
 # =========================
 __pycache__/
 *.py[cod]
@@ -15,7 +15,7 @@ wheels/
 pip-wheel-metadata/.
 
 # =========================
-# Virtual environments:-
+# Virtual environments:
 # =========================
 .venv/
 venv/
